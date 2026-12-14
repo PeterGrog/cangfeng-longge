@@ -1,0 +1,25 @@
+{
+  "name": "苍风龙歌 · 风铃浮庭",
+  "short_name": "苍风龙歌",
+  "description": "3D 奇幻动作单关试玩版",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#8dd8f5",
+  "theme_color": "#339be6",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
